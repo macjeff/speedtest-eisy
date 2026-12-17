@@ -2,6 +2,8 @@
 
 Speed Test measures your internet download speed, upload speed and ping from the eisy, keeps the history, and shows averages for today, this week, this month and by time of day.
 
+![The Internet Speed screen on eisy](speedtest-screen.png)
+
 ## Your results are public
 The test uses M-Lab (Measurement Lab), a research project. **M-Lab has approved the use of this with the EISY.** **M-Lab publishes every test**, including your internet (IP) address, your speeds and the time, in an open database that anyone can read. It cannot be taken back.
 
